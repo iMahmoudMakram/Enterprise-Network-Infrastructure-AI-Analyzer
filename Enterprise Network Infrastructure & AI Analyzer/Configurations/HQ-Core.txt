@@ -1,0 +1,210 @@
+Current configuration : 3574 bytes
+!
+version 12.2(37)SE1
+no service timestamps log datetime msec
+no service timestamps debug datetime msec
+service password-encryption
+!
+hostname HQ-Core
+!
+!
+enable secret 5 $1$mERr$gjNBR1u.Is9z7oaYvbvh//
+!
+!
+!
+!
+!
+ip routing
+!
+!
+!
+!
+username admin privilege 15 secret 5 $1$mERr$RldxcCZEZsTFTETUyRaA50
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+ip ssh version 2
+no ip domain-lookup
+ip domain-name company.local
+!
+!
+spanning-tree mode pvst
+spanning-tree vlan 1,10,20,30,40,50 priority 24576
+!
+!
+!
+!
+!
+!
+interface FastEthernet0/1
+ no switchport
+ ip address 10.10.60.2 255.255.255.252
+ duplex auto
+ speed auto
+!
+interface FastEthernet0/2
+ switchport trunk allowed vlan 10,20,30,40,50
+ switchport trunk encapsulation dot1q
+ switchport mode trunk
+!
+interface FastEthernet0/3
+ switchport trunk allowed vlan 10,20,30,40,50
+ switchport trunk encapsulation dot1q
+ switchport mode trunk
+!
+interface FastEthernet0/4
+ switchport trunk allowed vlan 10,20,30,40,50
+ switchport trunk encapsulation dot1q
+ switchport mode trunk
+!
+interface FastEthernet0/5
+ description Access_Point
+ switchport access vlan 50
+ switchport mode access
+ spanning-tree portfast
+!
+interface FastEthernet0/6
+ description Servers_VLAN40
+ switchport access vlan 40
+ switchport mode access
+ spanning-tree portfast
+!
+interface FastEthernet0/7
+ description Servers_VLAN40
+ switchport access vlan 40
+ switchport mode access
+ spanning-tree portfast
+!
+interface FastEthernet0/8
+ description Servers_VLAN40
+ switchport access vlan 40
+ switchport mode access
+ spanning-tree portfast
+!
+interface FastEthernet0/9
+ description Servers_VLAN40
+ switchport access vlan 40
+ switchport mode access
+ spanning-tree portfast
+!
+interface FastEthernet0/10
+!
+interface FastEthernet0/11
+!
+interface FastEthernet0/12
+!
+interface FastEthernet0/13
+!
+interface FastEthernet0/14
+!
+interface FastEthernet0/15
+!
+interface FastEthernet0/16
+!
+interface FastEthernet0/17
+!
+interface FastEthernet0/18
+!
+interface FastEthernet0/19
+!
+interface FastEthernet0/20
+!
+interface FastEthernet0/21
+!
+interface FastEthernet0/22
+!
+interface FastEthernet0/23
+!
+interface FastEthernet0/24
+!
+interface GigabitEthernet0/1
+!
+interface GigabitEthernet0/2
+!
+interface Vlan1
+ no ip address
+ shutdown
+!
+interface Vlan10
+ description Admin_Gateway
+ mac-address 0009.7c9c.1501
+ ip address 10.10.10.1 255.255.255.0
+ ip helper-address 10.10.40.10
+!
+interface Vlan20
+ description HR_Gateway
+ mac-address 0009.7c9c.1502
+ ip address 10.10.20.1 255.255.255.0
+ ip helper-address 10.10.40.10
+!
+interface Vlan30
+ description IT_Gateway
+ mac-address 0009.7c9c.1503
+ ip address 10.10.30.1 255.255.255.0
+ ip helper-address 10.10.40.10
+!
+interface Vlan40
+ description Servers_Gateway
+ mac-address 0009.7c9c.1504
+ ip address 10.10.40.1 255.255.255.0
+!
+interface Vlan50
+ description WiFi_Gateway
+ mac-address 0009.7c9c.1505
+ ip address 10.10.50.1 255.255.255.0
+ ip helper-address 10.10.40.10
+!
+router ospf 1
+ router-id 4.4.4.4
+ log-adjacency-changes
+ network 10.10.10.0 0.0.0.255 area 0
+ network 10.10.20.0 0.0.0.255 area 0
+ network 10.10.30.0 0.0.0.255 area 0
+ network 10.10.40.0 0.0.0.255 area 0
+ network 10.10.50.0 0.0.0.255 area 0
+ network 10.10.60.0 0.0.0.3 area 0
+!
+ip classless
+!
+ip flow-export version 9
+!
+!
+access-list 50 permit 10.10.10.0 0.0.0.255
+!
+banner motd ^C
+Unauthorized Access Prohibited
+^C
+!
+!
+!
+!
+!
+line con 0
+ password 7 0802455D0A16544541
+ logging synchronous
+ login
+!
+line aux 0
+!
+line vty 0 4
+ access-class 50 in
+ password 7 0802455D0A16544541
+ login local
+ transport input ssh
+line vty 5 15
+ access-class 50 in
+ password 7 0802455D0A16544541
+ login local
+ transport input ssh
+!
+!
+!
+!
+end

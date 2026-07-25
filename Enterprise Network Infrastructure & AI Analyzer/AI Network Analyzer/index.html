@@ -1,0 +1,938 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Enterprise Network Infrastructure & AI Analyzer based on Huawei ICT Academy Data Communication & Network Technology by Mahmoud Makram.">
+  <title>Enterprise Network Infrastructure & AI Analyzer | Mahmoud Makram</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ==========================================================================
+       1. NAVIGATION BAR
+       ========================================================================== -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <!-- Logo & Brand Name -->
+      <a href="#home" class="nav-brand">
+        <div class="brand-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">Enterprise Network Infrastructure &amp; AI Analyzer</span>
+          <span class="brand-tag">Cisco &amp; AI Infrastructure</span>
+        </div>
+      </a>
+
+      <!-- Navigation Links -->
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About Project</a></li>
+        <li><a href="#ai-analyzer" class="nav-link">AI Analyzer</a></li>
+        <li><a href="#features" class="nav-link">Network Features</a></li>
+        <li><a href="#gallery" class="nav-link">Gallery</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <!-- Nav Actions -->
+      <div class="nav-actions">
+        <div class="mobile-toggle" id="mobileToggle" aria-label="Toggle Mobile Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+
+  <!-- ==========================================================================
+       2. HOME SECTION (#home)
+       ========================================================================== -->
+  <section class="hero-section" id="home">
+    <div class="container">
+      <div class="hero-grid">
+        <!-- Left Content -->
+        <div class="hero-content">
+          <div class="hero-project-badge">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+            </svg>
+            Huawei ICT Academy - Practical Project
+          </div>
+
+          <div class="hero-logo-box">
+            <div class="hero-logo-icon">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="8" rx="2"/>
+                <rect x="2" y="14" width="20" height="8" rx="2"/>
+                <line x1="6" y1="6" x2="6.01" y2="6"/>
+                <line x1="6" y1="18" x2="6.01" y2="18"/>
+                <path d="M12 10v4"/>
+              </svg>
+            </div>
+            <div>
+              <span style="font-size: 0.85rem; font-weight: 700; color: var(--accent-color); text-transform: uppercase; letter-spacing: 1px;">Data Communication &amp; Network Technology</span>
+              <h3 style="font-size: 1.2rem; font-weight: 800;">Enterprise Infrastructure &amp; AI</h3>
+            </div>
+          </div>
+
+          <h1 class="hero-title">
+            Enterprise Network Infrastructure <span>&amp; AI Analyzer</span>
+          </h1>
+
+          <p class="hero-description">
+            A practical enterprise networking project developed after completing the Huawei ICT Academy Data Communication and Network Technology course, enhanced with an AI-powered Network Analyzer for intelligent configuration analysis and infrastructure insights.
+          </p>
+
+          <!-- Large "Go to Start" Button -->
+          <a href="#about" class="btn-primary" id="goToStartBtn">
+            <span>Go to Start</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="12" y1="5" x2="12" y2="19"/>
+              <polyline points="19 12 12 19 5 12"/>
+            </svg>
+          </a>
+
+          <!-- Author Info Badge -->
+          <div class="hero-author-meta">
+            <div class="author-avatar">MM</div>
+            <div class="author-info">
+              <h4>Mahmoud Makram</h4>
+              <p>Telecommunications Engineer &amp; AI Developer</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Hero Visual: Real Cisco Packet Tracer Topology Image -->
+        <div class="hero-visual-card glass-card gallery-photo-card" 
+             data-gallery-img="images/network-topology.png" 
+             data-gallery-title="Cisco Packet Tracer — Enterprise Network Topology" 
+             data-gallery-desc="Full enterprise multi-branch topology designed and verified in Cisco Packet Tracer. Features HQ, Branch 1, Branch 2, Cisco ASA firewall perimeter security, OSPF routing, VLAN segmentation, and central server farm. Click image to expand to full size.">
+          <div class="visual-top-bar">
+            <div class="window-dots">
+              <span class="dot dot-red"></span>
+              <span class="dot dot-yellow"></span>
+              <span class="dot dot-green"></span>
+            </div>
+            <div class="visual-title">cisco_packet_tracer_enterprise.pkt</div>
+          </div>
+
+          <div class="hero-topology-img-container">
+            <img src="images/network-topology.png" alt="Cisco Packet Tracer Enterprise Network Topology" class="hero-topology-real-img" />
+            <div class="gallery-overlay">
+              <div class="gallery-zoom-icon">🔍 View Full Topology</div>
+            </div>
+          </div>
+          <div style="padding: 0.75rem 1rem; background: var(--bg-tertiary); border-top: 1px solid var(--card-border); display: flex; align-items: center; justify-content: space-between; font-size: 0.8rem; font-weight: 600; color: var(--text-muted);">
+            <span>🌐 Live Packet Tracer Architecture</span>
+            <span style="color: var(--success-color); font-weight: 700;">● Click to Expand</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==========================================================================
+       3. ABOUT PROJECT SECTION (#about)
+       ========================================================================== -->
+  <section class="section-padding" id="about" style="background: var(--bg-secondary);">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">Practical Network Architecture</div>
+        <h2 class="section-title">About The Project</h2>
+        <p class="section-subtitle">Huawei ICT Academy - Data Communication and Network Technology</p>
+      </div>
+
+      <div class="about-grid">
+        <!-- Left: Updated Narrative -->
+        <div class="about-text-content">
+          <div class="huawei-badge">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+            </svg>
+            Huawei ICT Academy Coursework
+          </div>
+
+          <p class="about-lead">
+            This is a practical enterprise networking project developed after successfully completing the Huawei ICT Academy course "Data Communication and Network Technology".
+          </p>
+
+          <p class="about-description">
+            The network infrastructure was implemented using the enterprise networking concepts learned throughout the course.
+          </p>
+
+          <p class="about-description">
+            To extend the project beyond traditional networking, I developed an AI Network Analyzer that automatically analyzes Cisco configurations, generates dashboards, reports and infrastructure insights.
+          </p>
+
+          <p class="about-description" style="font-weight: 700; color: var(--accent-color);">
+            The AI Network Analyzer is my own enhancement as an AI Developer.
+          </p>
+
+          <h4 style="font-size: 1.1rem; font-weight: 700; margin-top: 1rem;">Core Enterprise Components (Click to View):</h4>
+
+          <div class="about-features-list">
+            <div class="about-feature-item" data-component="HQ-R1">
+              <div class="feature-check-icon">✓</div>
+              <span>HQ-R1 — Headquarters Router</span>
+            </div>
+            <div class="about-feature-item" data-component="HQ-Core">
+              <div class="feature-check-icon">✓</div>
+              <span>HQ-Core — Layer-3 Core Switch</span>
+            </div>
+            <div class="about-feature-item" data-component="BR1-R1">
+              <div class="feature-check-icon">✓</div>
+              <span>BR1-R1 — Branch Office 1 Router</span>
+            </div>
+            <div class="about-feature-item" data-component="BR2-R1">
+              <div class="feature-check-icon">✓</div>
+              <span>BR2-R1 — Branch Office 2 Router</span>
+            </div>
+            <div class="about-feature-item" data-component="Cisco ASA Firewall">
+              <div class="feature-check-icon">✓</div>
+              <span>Cisco ASA Firewall</span>
+            </div>
+            <div class="about-feature-item" data-component="ISP Router">
+              <div class="feature-check-icon">✓</div>
+              <span>ISP Router</span>
+            </div>
+            <div class="about-feature-item" data-component="OSPF">
+              <div class="feature-check-icon">✓</div>
+              <span>OSPF Dynamic Routing</span>
+            </div>
+            <div class="about-feature-item" data-component="VLANs">
+              <div class="feature-check-icon">✓</div>
+              <span>VLAN Segmentation &amp; Inter-VLAN Routing</span>
+            </div>
+            <div class="about-feature-item" data-component="DHCP Server">
+              <div class="feature-check-icon">✓</div>
+              <span>DHCP Server (6 Pools)</span>
+            </div>
+            <div class="about-feature-item" data-component="DNS Server">
+              <div class="feature-check-icon">✓</div>
+              <span>DNS Server — company.local</span>
+            </div>
+            <div class="about-feature-item" data-component="WEB Server">
+              <div class="feature-check-icon">✓</div>
+              <span>Web Server — 10.10.40.30</span>
+            </div>
+            <div class="about-feature-item" data-component="FTP Server">
+              <div class="feature-check-icon">✓</div>
+              <span>FTP Server — 10.10.40.40</span>
+            </div>
+            <div class="about-feature-item" data-component="Wireless Network">
+              <div class="feature-check-icon">✓</div>
+              <span>Wireless Network — VLAN 50</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: AI Capabilities Panel -->
+        <div class="ai-cap-card glass-card">
+          <div class="ai-cap-header">
+            <div class="ai-icon-large">
+              <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 2a10 10 0 1 0 10 10H12V2z"/>
+                <circle cx="12" cy="12" r="3"/>
+              </svg>
+            </div>
+            <div>
+              <h3>AI Network Analyzer</h3>
+              <p>Self-Designed Extension by Mahmoud Makram</p>
+            </div>
+          </div>
+
+          <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 1.5rem; line-height: 1.6;">
+            Click any analysis output item below to view real Packet Tracer telemetry:
+          </p>
+
+          <div class="ai-output-list">
+            <div class="ai-output-item" data-component="HQ-R1">
+              <div class="ai-output-badge">🖥️</div>
+              <span>HQ-R1 Routing & OSPF Details</span>
+            </div>
+            <div class="ai-output-item" data-component="HQ-Core">
+              <div class="ai-output-badge">🔀</div>
+              <span>HQ-Core Inter-VLAN Interfaces</span>
+            </div>
+            <div class="ai-output-item" data-component="Cisco ASA Firewall">
+              <div class="ai-output-badge">🛡️</div>
+              <span>Cisco ASA Firewall Rules & NAT</span>
+            </div>
+            <div class="ai-output-item" data-component="DHCP Server">
+              <div class="ai-output-badge">🏷️</div>
+              <span>DHCP Pools & Relay Addresses</span>
+            </div>
+            <div class="ai-output-item" data-component="DNS Server">
+              <div class="ai-output-badge">🌐</div>
+              <span>DNS Zone (company.local) Records</span>
+            </div>
+            <div class="ai-output-item" data-component="Wireless Network">
+              <div class="ai-output-badge">📡</div>
+              <span>Wireless Gateway & SSID Details</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==========================================================================
+       4. AI NETWORK ANALYZER SECTION (#ai-analyzer)
+       ========================================================================== -->
+  <section class="section-padding ai-dashboard-section" id="ai-analyzer">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">Interactive Enterprise Explorer</div>
+        <h2 class="section-title">AI Network Analyzer & Device Explorer</h2>
+        <p class="section-subtitle">Click any device card below to inspect exact Packet Tracer configurations, interface IPs, VLAN SVIs, and firewall ACLs.</p>
+      </div>
+
+      <!-- INTERACTIVE DEVICE EXPLORER CARDS GRID -->
+      <h3 style="font-size: 1.25rem; font-weight: 800; text-align: center; margin-bottom: 1.5rem;">
+        Enterprise Devices & Servers Explorer
+      </h3>
+      <p class="explorer-subtitle">Click any card to open its detailed Packet Tracer project configuration modal:</p>
+
+      <div class="devices-explorer-grid">
+        <!-- 1. HQ-R1 -->
+        <div class="device-explorer-card glass-card" data-component="HQ-R1" data-device-type="router">
+          <div class="device-card-header">
+            <div class="device-card-icon">⚡</div>
+            <span class="device-badge-tag">Router ID: 3.3.3.3</span>
+          </div>
+          <h4 class="device-card-title">HQ-R1</h4>
+          <p class="device-card-desc">Headquarters Core Router - OSPF Process 1</p>
+          <div class="device-click-hint">Inspect Configuration →</div>
+        </div>
+
+        <!-- 2. HQ-Core -->
+        <div class="device-explorer-card glass-card" data-component="HQ-Core" data-device-type="switch">
+          <div class="device-card-header">
+            <div class="device-card-icon">🔀</div>
+            <span class="device-badge-tag">Mgmt: 10.10.60.2</span>
+          </div>
+          <h4 class="device-card-title">HQ-Core</h4>
+          <p class="device-card-desc">Layer-3 Core Switch - Inter-VLAN Routing</p>
+          <div class="device-click-hint">Inspect Configuration →</div>
+        </div>
+
+        <!-- 3. BR1-R1 -->
+        <div class="device-explorer-card glass-card" data-component="BR1-R1" data-device-type="router">
+          <div class="device-card-header">
+            <div class="device-card-icon">🌐</div>
+            <span class="device-badge-tag">GW: 192.168.1.1</span>
+          </div>
+          <h4 class="device-card-title">BR1-R1</h4>
+          <p class="device-card-desc">Branch Office 1 Router - OSPF Enabled</p>
+          <div class="device-click-hint">Inspect Configuration →</div>
+        </div>
+
+        <!-- 4. BR2-R1 -->
+        <div class="device-explorer-card glass-card" data-component="BR2-R1" data-device-type="router">
+          <div class="device-card-header">
+            <div class="device-card-icon">📡</div>
+            <span class="device-badge-tag">GW: 192.168.2.1</span>
+          </div>
+          <h4 class="device-card-title">BR2-R1</h4>
+          <p class="device-card-desc">Branch Office 2 Router - Wireless Gateway</p>
+          <div class="device-click-hint">Inspect Configuration →</div>
+        </div>
+
+        <!-- 5. Cisco ASA Firewall -->
+        <div class="device-explorer-card glass-card" data-component="Cisco ASA Firewall" data-device-type="firewall">
+          <div class="device-card-header">
+            <div class="device-card-icon">🛡️</div>
+            <span class="device-badge-tag">SSH Admin</span>
+          </div>
+          <h4 class="device-card-title">Cisco ASA Firewall</h4>
+          <p class="device-card-desc">Enterprise Perimeter Firewall & NAT</p>
+          <div class="device-click-hint">Inspect Configuration →</div>
+        </div>
+
+        <!-- 6. ISP Router -->
+        <div class="device-explorer-card glass-card" data-component="ISP Router" data-device-type="router">
+          <div class="device-card-header">
+            <div class="device-card-icon">🌍</div>
+            <span class="device-badge-tag">WAN Edge</span>
+          </div>
+          <h4 class="device-card-title">ISP Router</h4>
+          <p class="device-card-desc">Internet Edge Provider Gateway</p>
+          <div class="device-click-hint">Inspect Configuration →</div>
+        </div>
+
+        <!-- 7. DHCP Server -->
+        <div class="device-explorer-card glass-card" data-component="DHCP Server" data-device-type="server">
+          <div class="device-card-header">
+            <div class="device-card-icon">🏷️</div>
+            <span class="device-badge-tag">10.10.40.10</span>
+          </div>
+          <h4 class="device-card-title">DHCP Server</h4>
+          <p class="device-card-desc">7 Enterprise IP Pools & Relay</p>
+          <div class="device-click-hint">Inspect Configuration →</div>
+        </div>
+
+        <!-- 8. DNS Server -->
+        <div class="device-explorer-card glass-card" data-component="DNS Server" data-device-type="server">
+          <div class="device-card-header">
+            <div class="device-card-icon">📑</div>
+            <span class="device-badge-tag">10.10.40.20</span>
+          </div>
+          <h4 class="device-card-title">DNS Server</h4>
+          <p class="device-card-desc">Zone: company.local Records</p>
+          <div class="device-click-hint">Inspect Configuration →</div>
+        </div>
+
+        <!-- 9. WEB Server -->
+        <div class="device-explorer-card glass-card" data-component="WEB Server" data-device-type="server">
+          <div class="device-card-header">
+            <div class="device-card-icon">🖥️</div>
+            <span class="device-badge-tag">10.10.40.30</span>
+          </div>
+          <h4 class="device-card-title">WEB Server</h4>
+          <p class="device-card-desc">HTTP Enterprise Portal</p>
+          <div class="device-click-hint">Inspect Configuration →</div>
+        </div>
+
+        <!-- 10. FTP Server -->
+        <div class="device-explorer-card glass-card" data-component="FTP Server" data-device-type="server">
+          <div class="device-card-header">
+            <div class="device-card-icon">📁</div>
+            <span class="device-badge-tag">10.10.40.40</span>
+          </div>
+          <h4 class="device-card-title">FTP Server</h4>
+          <p class="device-card-desc">Storage Users: admin, hr, it</p>
+          <div class="device-click-hint">Inspect Configuration →</div>
+        </div>
+      </div>
+
+      <!-- PROTOTYPE UPLOAD BOX -->
+      <div class="upload-container">
+        <div class="upload-dropzone" id="uploadDropzone">
+          <div class="upload-icon-pulse">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+              <polyline points="17 8 12 3 7 8"/>
+              <line x1="12" y1="3" x2="12" y2="15"/>
+            </svg>
+          </div>
+          <h3 class="upload-title">Analyze Cisco Configuration File</h3>
+          <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 1.5rem;">
+            Click the Analyze button or choose a preset file to trigger the multi-stage AI analysis engine.
+          </p>
+
+          <!-- Large Upload Button -->
+          <button class="btn-primary" id="uploadBtn" type="button" style="margin: 0 auto;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"/>
+              <polygon points="10 8 16 12 10 16 10 8"/>
+            </svg>
+            <span>Analyze Configuration</span>
+          </button>
+
+          <!-- Preset Chips -->
+          <div class="sample-files-flex">
+            <span style="font-size: 0.8rem; color: var(--text-muted);">Preset Configs:</span>
+            <button class="sample-chip" data-file="HQ_R1_OSPF.cfg">HQ_R1_OSPF.cfg</button>
+            <button class="sample-chip" data-file="HQ_Core_Switch.cfg">HQ_Core_Switch.cfg</button>
+            <button class="sample-chip" data-file="Cisco_ASA_Firewall.cfg">Cisco_ASA_Firewall.cfg</button>
+          </div>
+
+          <!-- ANIMATED CHECKLIST PROGRESS SIMULATION -->
+          <div class="ai-checklist-wrapper" id="aiChecklistWrapper">
+            <div class="checklist-title">
+              <span>🤖 AI Analysis Engine Running...</span>
+            </div>
+            <div class="checklist-grid" id="checklistGrid">
+              <div class="checklist-item" id="check-0">⚪ Executive Summary</div>
+              <div class="checklist-item" id="check-1">⚪ Network Health</div>
+              <div class="checklist-item" id="check-2">⚪ Device Inventory</div>
+              <div class="checklist-item" id="check-3">⚪ VLAN Summary</div>
+              <div class="checklist-item" id="check-4">⚪ Routing Analysis</div>
+              <div class="checklist-item" id="check-5">⚪ Security Analysis</div>
+              <div class="checklist-item" id="check-6">⚪ Firewall Analysis</div>
+              <div class="checklist-item" id="check-7">⚪ DHCP Analysis</div>
+              <div class="checklist-item" id="check-8">⚪ DNS Analysis</div>
+              <div class="checklist-item" id="check-9">⚪ Server Overview</div>
+              <div class="checklist-item" id="check-10">⚪ Recommendations</div>
+            </div>
+          </div>
+
+          <!-- Success Banner -->
+          <div class="analysis-success-banner" id="analysisSuccessBanner">
+            ✨ Analysis Completed Successfully
+          </div>
+        </div>
+      </div>
+
+      <!-- DYNAMIC AI DASHBOARD RESULTS -->
+      <div class="dynamic-dashboard-output" id="dynamicDashboardOutput">
+        <h3 style="font-size: 1.5rem; font-weight: 800; text-align: center; margin-bottom: 1rem;">
+          AI Telemetry Results & Discovered Inventory
+        </h3>
+        <p style="text-align: center; color: var(--text-muted); font-size: 0.95rem; margin-bottom: 1.5rem;">
+          Click any row in the inventory table below to inspect its exact configuration modal!
+        </p>
+
+        <!-- Metrics Row -->
+        <div class="dashboard-metrics-grid">
+          <div class="metric-stat-card glass-card" data-component="HQ-Core">
+            <div class="metric-gauge-icon">100</div>
+            <div class="metric-info">
+              <h4>Network Health</h4>
+              <div class="metric-number" style="color: var(--success-color);">Grade A+</div>
+            </div>
+          </div>
+
+          <div class="metric-stat-card glass-card" data-component="HQ-R1">
+            <div class="metric-gauge-icon" style="background: rgba(37, 99, 235, 0.15); color: var(--primary-color);">10</div>
+            <div class="metric-info">
+              <h4>Devices Discovered</h4>
+              <div class="metric-number">All Online</div>
+            </div>
+          </div>
+
+          <div class="metric-stat-card glass-card" data-component="Cisco ASA Firewall">
+            <div class="metric-gauge-icon" style="background: rgba(16, 185, 129, 0.15); color: var(--success-color);">0</div>
+            <div class="metric-info">
+              <h4>Security Vulnerabilities</h4>
+              <div class="metric-number" style="color: var(--success-color);">Compliant</div>
+            </div>
+          </div>
+
+          <div class="metric-stat-card glass-card" data-component="OSPF">
+            <div class="metric-gauge-icon" style="background: rgba(245, 158, 11, 0.15); color: var(--warning-color);">3</div>
+            <div class="metric-info">
+              <h4>OSPF Neighbors</h4>
+              <div class="metric-number">Area 0 FULL</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Detailed Table & Terminal Grid -->
+        <div class="dashboard-details-grid">
+          <!-- Discovered Devices Table (Rows Clickable!) -->
+          <div class="dashboard-table-card glass-card">
+            <div class="dashboard-card-title">
+              <span>Discovered Network Devices</span>
+              <span class="status-badge status-online">● Click Row for Details</span>
+            </div>
+            <table class="net-table">
+              <thead>
+                <tr>
+                  <th>Device Hostname</th>
+                  <th>Role</th>
+                  <th>Management / IP</th>
+                  <th>Protocol / Services</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr data-component="HQ-R1">
+                  <td><strong>HQ-R1</strong></td>
+                  <td>Headquarters Router</td>
+                  <td>3.3.3.3 (Router ID)</td>
+                  <td>OSPF Process 1</td>
+                </tr>
+                <tr data-component="HQ-Core">
+                  <td><strong>HQ-Core</strong></td>
+                  <td>Layer-3 Core Switch</td>
+                  <td>10.10.60.2</td>
+                  <td>Inter-VLAN SVI 10-50</td>
+                </tr>
+                <tr data-component="BR1-R1">
+                  <td><strong>BR1-R1</strong></td>
+                  <td>Branch 1 Router</td>
+                  <td>192.168.1.1</td>
+                  <td>OSPF & DHCP Relay</td>
+                </tr>
+                <tr data-component="BR2-R1">
+                  <td><strong>BR2-R1</strong></td>
+                  <td>Branch 2 Router</td>
+                  <td>192.168.2.1 / 192.168.50.1</td>
+                  <td>OSPF & Wi-Fi Gateway</td>
+                </tr>
+                <tr data-component="Cisco ASA Firewall">
+                  <td><strong>Cisco ASA</strong></td>
+                  <td>Enterprise Firewall</td>
+                  <td>Inside / Outside</td>
+                  <td>NAT & SSH Admin</td>
+                </tr>
+                <tr data-component="DHCP Server">
+                  <td><strong>DHCP Server</strong></td>
+                  <td>Centralized Server</td>
+                  <td>10.10.40.10</td>
+                  <td>6 Enterprise Pools</td>
+                </tr>
+                <tr data-component="DNS Server">
+                  <td><strong>DNS Server</strong></td>
+                  <td>Domain Resolution</td>
+                  <td>10.10.40.20</td>
+                  <td>Zone: company.local</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- AI Console Terminal Logs -->
+          <div class="terminal-console-card">
+            <div class="console-header">
+              <span>AI ANALYZER CONSOLE</span>
+              <span>v2.4 HUAWEI ICT</span>
+            </div>
+            <div class="console-logs" id="consoleLogs">
+              <div class="log-entry">[<span class="cyan">INFO</span>] Parsing Cisco IOS statements...</div>
+              <div class="log-entry">[<span class="green">OK</span>] HQ-R1 Router ID 3.3.3.3 verified.</div>
+              <div class="log-entry">[<span class="green">OK</span>] HQ-Core Inter-VLAN SVIs 10,20,30,40,50 active.</div>
+              <div class="log-entry">[<span class="cyan">INFO</span>] Checking Cisco ASA NAT & ACL security...</div>
+              <div class="log-entry">[<span class="green">OK</span>] DHCP Relay target 10.10.40.10 confirmed.</div>
+              <div class="log-entry">[<span class="green">OK</span>] DNS Zone 'company.local' records verified.</div>
+              <div class="log-entry">[<span class="green">SUCCESS</span>] AI Configuration Analysis Complete.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ==========================================================================
+       5. NETWORK FEATURES SECTION (#features)
+       ========================================================================== -->
+  <section class="section-padding" id="features" style="background: var(--bg-secondary);">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">Infrastructure Technologies</div>
+        <h2 class="section-title">Enterprise Network Features</h2>
+        <p class="section-subtitle">Click any card below to view detailed Packet Tracer configurations, gateways, and subnets.</p>
+      </div>
+
+      <div class="features-grid">
+        <!-- 1. OSPF Routing -->
+        <div class="network-feature-card glass-card" data-component="OSPF">
+          <div>
+            <div class="net-feat-top">
+              <div class="net-feat-icon">⚡</div>
+              <span class="net-feat-tag">Routing</span>
+            </div>
+            <h3 class="net-feat-title">OSPF Routing</h3>
+            <p class="net-feat-desc">Dynamic Open Shortest Path First Area 0 routing across HQ-Core, HQ-R1, BR1-R1, and BR2-R1.</p>
+          </div>
+          <div class="net-feat-action">
+            <span>View OSPF Details</span> →
+          </div>
+        </div>
+
+        <!-- 2. VLANs -->
+        <div class="network-feature-card glass-card" data-component="VLANs">
+          <div>
+            <div class="net-feat-top">
+              <div class="net-feat-icon">🔀</div>
+              <span class="net-feat-tag">Switching</span>
+            </div>
+            <h3 class="net-feat-title">VLAN Segmentation</h3>
+            <p class="net-feat-desc">VLANs 10 (Admin), 20 (HR), 30 (IT), 40 (Servers), 50 (WiFi) — Inter-VLAN routing on HQ-Core with 802.1Q trunking.</p>
+          </div>
+          <div class="net-feat-action">
+            <span>View VLAN Details</span> →
+          </div>
+        </div>
+
+        <!-- 3. DHCP -->
+        <div class="network-feature-card glass-card" data-component="DHCP Server">
+          <div>
+            <div class="net-feat-top">
+              <div class="net-feat-icon">🏷️</div>
+              <span class="net-feat-tag">Services</span>
+            </div>
+            <h3 class="net-feat-title">DHCP Server</h3>
+            <p class="net-feat-desc">Centralized DHCP Server (10.10.40.10) with 6 pools: Admin, HR, IT, WiFi, BR1, BR2. DHCP Relay configured on all routers.</p>
+          </div>
+          <div class="net-feat-action">
+            <span>View DHCP Details</span> →
+          </div>
+        </div>
+
+        <!-- 4. DNS -->
+        <div class="network-feature-card glass-card" data-component="DNS Server">
+          <div>
+            <div class="net-feat-top">
+              <div class="net-feat-icon">📑</div>
+              <span class="net-feat-tag">Services</span>
+            </div>
+            <h3 class="net-feat-title">DNS Server</h3>
+            <p class="net-feat-desc">Domain name resolution for company.local zone mapping dhcp, dns, www, and ftp servers.</p>
+          </div>
+          <div class="net-feat-action">
+            <span>View DNS Details</span> →
+          </div>
+        </div>
+
+        <!-- 5. Web Server -->
+        <div class="network-feature-card glass-card" data-component="WEB Server">
+          <div>
+            <div class="net-feat-top">
+              <div class="net-feat-icon">🖥️</div>
+              <span class="net-feat-tag">Hosting</span>
+            </div>
+            <h3 class="net-feat-title">Web Server</h3>
+            <p class="net-feat-desc">Internal HTTP Server (10.10.40.30) hosting the enterprise corporate website.</p>
+          </div>
+          <div class="net-feat-action">
+            <span>View Web Details</span> →
+          </div>
+        </div>
+
+        <!-- 6. FTP Server -->
+        <div class="network-feature-card glass-card" data-component="FTP Server">
+          <div>
+            <div class="net-feat-top">
+              <div class="net-feat-icon">📁</div>
+              <span class="net-feat-tag">Storage</span>
+            </div>
+            <h3 class="net-feat-title">FTP Server</h3>
+            <p class="net-feat-desc">File Transfer Protocol (10.10.40.40) with configured accounts: admin, hr, and it.</p>
+          </div>
+          <div class="net-feat-action">
+            <span>View FTP Details</span> →
+          </div>
+        </div>
+
+        <!-- 7. Cisco ASA Firewall -->
+        <div class="network-feature-card glass-card" data-component="Cisco ASA Firewall">
+          <div>
+            <div class="net-feat-top">
+              <div class="net-feat-icon">🛡️</div>
+              <span class="net-feat-tag" style="background: rgba(239, 68, 68, 0.15); color: var(--danger-color);">Security</span>
+            </div>
+            <h3 class="net-feat-title">Cisco ASA Firewall</h3>
+            <p class="net-feat-desc">Cisco ASA Firewall with SSH enabled, username: admin, password: Cisco123, NAT (Inside→Outside PAT), and ACL rules configured.</p>
+          </div>
+          <div class="net-feat-action">
+            <span>View Firewall Details</span> →
+          </div>
+        </div>
+
+        <!-- 8. NAT -->
+        <div class="network-feature-card glass-card" data-component="Cisco ASA Firewall">
+          <div>
+            <div class="net-feat-top">
+              <div class="net-feat-icon">🔄</div>
+              <span class="net-feat-tag">Edge</span>
+            </div>
+            <h3 class="net-feat-title">NAT Translation</h3>
+            <p class="net-feat-desc">Network Address Translation hiding internal RFC 1918 private subnets behind WAN IPs.</p>
+          </div>
+          <div class="net-feat-action">
+            <span>View NAT Details</span> →
+          </div>
+        </div>
+
+        <!-- 9. SSH -->
+        <div class="network-feature-card glass-card" data-component="Cisco ASA Firewall">
+          <div>
+            <div class="net-feat-top">
+              <div class="net-feat-icon">🔐</div>
+              <span class="net-feat-tag">Management</span>
+            </div>
+            <h3 class="net-feat-title">SSH Secure Management</h3>
+            <p class="net-feat-desc">Encrypted SSH remote console management with admin authentication.</p>
+          </div>
+          <div class="net-feat-action">
+            <span>View SSH Details</span> →
+          </div>
+        </div>
+
+        <!-- 10. Wireless Network -->
+        <div class="network-feature-card glass-card" data-component="Wireless Network">
+          <div>
+            <div class="net-feat-top">
+              <div class="net-feat-icon">📡</div>
+              <span class="net-feat-tag">Wi-Fi</span>
+            </div>
+            <h3 class="net-feat-title">Wireless Network</h3>
+            <p class="net-feat-desc">Enterprise WiFi SSID, Gateway 192.168.50.1, dynamic IP leases from Central DHCP Server.</p>
+          </div>
+          <div class="net-feat-action">
+            <span>View Wi-Fi Details</span> →
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==========================================================================
+       6. PROJECT GALLERY SECTION (#gallery)
+       ========================================================================== -->
+  <section class="section-padding" id="gallery">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">Visual Showcase</div>
+        <h2 class="section-title">Project Diagrams & Screenshots</h2>
+        <p class="section-subtitle">Click any thumbnail below to open full details in a lightbox viewer.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <!-- 1. Cisco Packet Tracer Full Network Topology -->
+        <div class="gallery-card glass-card gallery-photo-card" data-gallery-img="images/network-topology.png" data-gallery-title="Cisco Packet Tracer — Full Network Topology" data-gallery-desc="Complete multi-branch enterprise network topology built in Cisco Packet Tracer. Includes HQ, Branch 1, Branch 2, firewalls, routers, switches, servers, and wireless access points all interconnected via OSPF routing.">
+          <div class="gallery-thumb-container">
+            <img src="images/network-topology.png" alt="Cisco Packet Tracer Network Topology" class="gallery-real-img" loading="lazy" />
+            <div class="gallery-overlay">
+              <div class="gallery-zoom-icon">🔍</div>
+            </div>
+          </div>
+          <div class="gallery-content">
+            <h3 class="gallery-title">Network Topology</h3>
+            <span class="gallery-category">Cisco Packet Tracer — Full Enterprise Architecture</span>
+          </div>
+        </div>
+
+        <!-- 2. HQ-R1 Routing Table -->
+        <div class="gallery-card glass-card gallery-photo-card" data-gallery-img="images/routing-table.png" data-gallery-title="HQ-R1 — show ip route" data-gallery-desc="Output of 'show ip route' on HQ-R1 demonstrating full OSPF routing table. All branch and server subnets (10.10.x.x, 172.16.x.x, 192.168.x.x) are dynamically learned via OSPF Area 0 process with a default route pointing to the ISP.">
+          <div class="gallery-thumb-container">
+            <img src="images/routing-table.png" alt="HQ-R1 show ip route output" class="gallery-real-img" loading="lazy" />
+            <div class="gallery-overlay">
+              <div class="gallery-zoom-icon">🔍</div>
+            </div>
+          </div>
+          <div class="gallery-content">
+            <h3 class="gallery-title">OSPF Routing Table</h3>
+            <span class="gallery-category">HQ-R1 — show ip route (Full OSPF Routes)</span>
+          </div>
+        </div>
+
+        <!-- 3. HQ-Core VLAN Trunk Interfaces -->
+        <div class="gallery-card glass-card gallery-photo-card" data-gallery-img="images/vlan-trunk.png" data-gallery-title="HQ-Core — show interfaces trunk" data-gallery-desc="Output of 'show interfaces trunk' on HQ-Core Layer-3 switch. Ports Fa0/2, Fa0/3, and Fa0/4 are all operating in 802.1q trunking mode carrying VLANs 10, 20, 30, 40, and 50 — enabling full inter-VLAN routing across all departments.">
+          <div class="gallery-thumb-container">
+            <img src="images/vlan-trunk.png" alt="HQ-Core show interfaces trunk" class="gallery-real-img" loading="lazy" />
+            <div class="gallery-overlay">
+              <div class="gallery-zoom-icon">🔍</div>
+            </div>
+          </div>
+          <div class="gallery-content">
+            <h3 class="gallery-title">VLAN Trunk Interfaces</h3>
+            <span class="gallery-category">HQ-Core — show interfaces trunk (VLANs 10–50)</span>
+          </div>
+        </div>
+
+        <!-- 4. DHCP Server Ping Test -->
+        <div class="gallery-card glass-card gallery-photo-card" data-gallery-img="images/dhcp-ping-test.png" data-gallery-title="DHCP Server Connectivity Test — Ping 10.10.40.10" data-gallery-desc="Successful ping to the centralized DHCP Server at 10.10.40.10 from an internal workstation. 4/4 packets received with 0% loss and 0ms average RTT, confirming full end-to-end connectivity across the VLAN-segmented enterprise network.">
+          <div class="gallery-thumb-container">
+            <img src="images/dhcp-ping-test.png" alt="Ping to DHCP Server 10.10.40.10" class="gallery-real-img" loading="lazy" />
+            <div class="gallery-overlay">
+              <div class="gallery-zoom-icon">🔍</div>
+            </div>
+          </div>
+          <div class="gallery-content">
+            <h3 class="gallery-title">DHCP Server Ping Test</h3>
+            <span class="gallery-category">End-to-End Connectivity — 0% Loss, 0ms RTT</span>
+          </div>
+        </div>
+
+        <!-- 5. Internet Connectivity Test (100%) -->
+        <div class="gallery-card glass-card gallery-photo-card" data-gallery-img="images/internet-ping-test.png" data-gallery-title="HQ-R1 Internet Connectivity Test — Ping 200.1.1.1" data-gallery-desc="HQ-R1 successfully pings the public ISP address 200.1.1.1 with 100% success rate (5/5 packets received). This confirms that NAT translation, Cisco ASA firewall policy, and the default route to the ISP are all correctly configured and operational.">
+          <div class="gallery-thumb-container">
+            <img src="images/internet-ping-test.png" alt="HQ-R1 ping 200.1.1.1 success 100%" class="gallery-real-img" loading="lazy" />
+            <div class="gallery-overlay">
+              <div class="gallery-zoom-icon">🔍</div>
+            </div>
+          </div>
+          <div class="gallery-content">
+            <h3 class="gallery-title">Internet Connectivity Test</h3>
+            <span class="gallery-category">HQ-R1 → ISP 200.1.1.1 — 100% Success Rate</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==========================================================================
+       7. CONTACT SECTION (#contact)
+       ========================================================================== -->
+  <section class="section-padding" id="contact" style="background: var(--bg-secondary);">
+    <div class="container">
+      <div class="contact-wrapper">
+        <div class="contact-card glass-card">
+          <div class="contact-avatar-large">MM</div>
+
+          <h2 class="contact-name">Mahmoud Makram</h2>
+
+          <div class="contact-titles">
+            <span class="contact-role-badge">Telecommunications Engineer</span>
+            <span class="contact-role-badge ai">AI Developer</span>
+          </div>
+
+          <p style="color: var(--text-muted); max-width: 600px; margin: 0 auto 2.5rem auto; line-height: 1.7;">
+            Specialized in designing enterprise multi-branch network infrastructures, Cisco ASA perimeter security, OSPF routing, and building AI tools for network automation and configuration analytics.
+          </p>
+
+          <div class="contact-buttons-flex">
+            <!-- GitHub Button -->
+            <a href="https://github.com/iMahmoudMakram" target="_blank" rel="noopener" class="social-btn github">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+              </svg>
+              <span>GitHub</span>
+            </a>
+
+            <!-- LinkedIn Button -->
+            <a href="https://www.linkedin.com/in/mahmoud-makram-67a1b3367" target="_blank" rel="noopener" class="social-btn linkedin">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.262-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+
+            <!-- Email Button -->
+            <button class="social-btn email" id="emailBtn" data-email="mahmoodmakram190@gmail.com">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                <polyline points="22,6 12,13 2,6"/>
+              </svg>
+              <span id="emailBtnText">Email Mahmoud</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==========================================================================
+       8. MODAL CONTAINER
+       ========================================================================== -->
+  <div class="modal-backdrop" id="modalBackdrop">
+    <div class="modal-content-box" id="modalContentBox">
+      <button class="modal-close-btn" id="modalCloseBtn" aria-label="Close Modal">&times;</button>
+      <div id="modalBody">
+        <!-- Dynamic Content Injected by JavaScript -->
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ==========================================================================
+       9. FOOTER
+       ========================================================================== -->
+  <footer class="footer">
+    <div class="container">
+      <p class="footer-text">
+        © 2026 Enterprise Network Infrastructure & AI Analyzer — Designed & Developed by <span class="footer-highlight">Mahmoud Makram</span>.
+      </p>
+      <p style="font-size: 0.8rem; color: var(--text-light); margin-top: 0.5rem;">
+        Huawei ICT Academy (Data Communication & Network Technology) & AI Developer Enhancement.
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
